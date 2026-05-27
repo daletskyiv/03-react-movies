@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import SearchBar from '../SearchBar/SearchBar';
-import type { Movie } from '../types/movie';
-import fetchMovies from '../services/movieService';
+import type { Movie } from '../../types/movie';
+import fetchMovies from '../../services/movieService';
 import Loader from '../Loader/Loader';
 import ErrorMessage from '../ErrorMessage/ErrorMessage';
 import MovieGrid from '../MovieGrid/MovieGrid';

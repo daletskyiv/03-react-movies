@@ -49,9 +49,9 @@ export default function App() {
     <>
       <Toaster position="top-center" reverseOrder={false} />
 
-      {isLoading && <Loader />}
-
       <SearchBar onSubmit={setQuery} />
+
+      {isLoading && <Loader />}
 
       {isError && <ErrorMessage />}
 
